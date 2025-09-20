@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Novaris - Fortnite Launcher</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="launcher">
+        <!-- Top Small Banner with Image -->
+        <header class="top-banner">
+            <img src="0x0.png" alt="Project Novaris" class="banner-image" onerror="this.style.display='none'">
+        </header>
+
+        <!-- Main Content -->
+        <div class="main-container">
+            <!-- Left Sidebar -->
+            <nav class="sidebar">
+                <div class="sidebar-header">
+                    <h2>Project Novaris</h2>
+                    <p>Fortnite Season 11.00</p>
+                </div>
+
+                <ul class="sidebar-menu">
+                    <li class="menu-item active" data-tab="news">
+                        <span class="menu-text">News</span>
+                    </li>
+                    <li class="menu-item" data-tab="play">
+                        <span class="menu-text">Play</span>
+                    </li>
+                </ul>
+
+                <div class="sidebar-footer">
+                    <div class="status-indicator" id="serverStatus">
+                        <span class="status-dot"></span>
+                        <span class="status-text">Backend: Connecting...</span>
+                    </div>
+                </div>
+            </nav>
+
+            <!-- Main Content Area -->
+            <main class="content-area">
+                <!-- News Tab -->
+                <div id="news-tab" class="tab-content active">
+                    <div class="news-container">
+                        <h1>Welcome to Project Novaris</h1>
+                        <p class="subtitle">Fortnite Season 11.00 Emulator</p>
+
+                        <div class="welcome-content">
+                            <h2>Project Novaris is Live!</h2>
+                            <p>Welcome to the most advanced Fortnite Season 11.00 emulator. Experience the glory days of Fortnite with our fully featured backend and launcher system.</p>
+
+                            <div class="features">
+                                <div>• Complete Season 11.00 experience</div>
+                                <div>• Full friend system and matchmaking</div>
+                                <div>• Battle Royale and Creative modes</div>
+                                <div>• Store and V-Bucks system</div>
+                                <div>• Custom launcher with DLL injection</div>
+                                <div>• Backend server on port 3000</div>
+                            </div>
+
+                            <div class="instructions">
+                                <h3>How to Get Started</h3>
+                                <ol>
+                                    <li>Click <strong>"Play"</strong> in the sidebar</li>
+                                    <li>Click <strong>"Select Fortnite Executable"</strong></li>
+                                    <li>Choose your FortniteClient-Win64-Shipping.exe file</li>
+                                    <li>Click <strong>"Launch Fortnite"</strong></li>
+                                    <li>Enjoy the Season 11.00 experience!</li>
+                                </ol>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Play Tab -->
+                <div id="play-tab" class="tab-content">
+                    <div class="play-container">
+                        <h1>Launch Fortnite</h1>
+
+                        <div class="launch-section">
+                            <div class="path-selection">
+                                <input type="text" id="gamePath" readonly placeholder="Select Fortnite executable...">
+                                <button id="selectPathBtn" class="btn-secondary">Select Executable</button>
+                            </div>
+
+                            <button id="launchBtn" class="btn-primary" disabled>
+                                Launch Fortnite
+                            </button>
+
+                            <div id="fileInfo" class="file-info">
+                                <div class="file-info-item">
+                                    <span class="file-info-label">Executable:</span>
+                                    <span id="exeName" class="file-info-value">-</span>
+                                </div>
+                                <div class="file-info-item">
+                                    <span class="file-info-label">Directory:</span>
+                                    <span id="gameDir" class="file-info-value">-</span>
+                                </div>
+                                <div class="file-info-item">
+                                    <span class="file-info-label">Status:</span>
+                                    <span id="fileStatus" class="file-info-value">Not selected</span>
+                                </div>
+                            </div>
+
+                            <div id="launchStatus" class="launch-status"></div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="renderer.js"></script>
+</body>
+</html>
+
